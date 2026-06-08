@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>To-Do Web App</h1>
+      <p>List your daily tasks</p>
+    </header>
+
+    <main>
+      <section class="form-card">
+        <h2>Add New Task</h2>
+
+        <input type="text" id="title" placeholder="Enter task title" />
+        <textarea id="description" placeholder="Enter task description"></textarea>
+        <input type="datetime-local" id="taskTime" />
+
+        <button onclick="addTask()">Save Task</button>
+      </section>
+
+      <section class="task-section">
+        <h2>Pending Tasks</h2>
+        <div id="pendingTasks"></div>
+
+        <h2>Completed Tasks</h2>
+        <div id="completedTasks"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
